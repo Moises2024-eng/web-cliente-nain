@@ -100,7 +100,7 @@ function generarBotonesHoras(uv) {
 
 
   (function() {
-    emailjs.init("TU_PUBLIC_KEY_AQUI");
+    emailjs.init('template_o82hbxi');
   })();
 
   document.getElementById('form-reclamo').addEventListener('submit', function(event) {
@@ -110,8 +110,8 @@ function generarBotonesHoras(uv) {
     btn.innerText = 'Enviando Reporte Completo...';
     btn.disabled = true;
 
-    const serviceID = 'default_service'; 
-    const templateID = 'TU_TEMPLATE_ID_AQUI';
+    const serviceID = 'service_njjh059'; 
+    const templateID = 'template_o82hbxi';
 
     emailjs.sendForm(serviceID, templateID, this)
       .then(() => {
